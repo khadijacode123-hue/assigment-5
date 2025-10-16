@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission Form</title>
+</head>
+
+<body bgcolor="pink">
+
+    <h1 align="center">🌸 ADMISSION FORM 🌸</h1>
+
+    <form action="">
+        <fieldset>
+            <legend><b>STUDENT INFORMATION</b></legend>
+
+            <!-- Personal Information -->
+            <h3>Personal Information</h3>
+            <table cellpadding="10" cellspacing="10">
+                <tr>
+                    <td><label>First Name:
+                            <input type="text" name="f-n" required>
+                        </label></td>
+                    <td><label>Last Name:
+                            <input type="text" name="l-n" required>
+                        </label></td>
+                    <td><label>Password:
+                            <input type="password" name="pass" required>
+                        </label></td>
+                </tr>
+            </table>
+
+            <!-- Contact Details -->
+            <h3>Contact Details</h3>
+            <table cellpadding="10" cellspacing="10">
+                <tr>
+                    <td><label>Email:
+                            <input placeholder="Enter email" type="email" name="g-m" required>
+                        </label></td>
+                    <td><label>Phone number:
+                            <input type="number" name="ph" required>
+                        </label></td>
+                    <td><label>Telephone:
+                            <input type="tel" name="tel" required>
+                        </label></td>
+                </tr>
+            </table>
+
+            <!-- Date and Time -->
+            <h3>Date & Time Details</h3>
+            <table cellpadding="10" cellspacing="10">
+                <tr>
+                    <td><label>Date of Birth:
+                            <input type="date" name="dob" required>
+                        </label></td>
+                    <td><label>Date & Time:
+                            <input type="datetime-local" name="dt" required>
+                        </label></td>
+                    <td><label>Month:
+                            <input type="month" name="mnt" required>
+                        </label></td>
+                </tr>
+            </table>
+
+            <!-- Address -->
+            <h3>Address Information</h3>
+            <table cellpadding="10" cellspacing="10">
+                <tr>
+                    <td><label>Address:
+                            <textarea placeholder="Enter your address" name="ad" cols="20" rows="4" required></textarea>
+                        </label></td>
+                    <td><label>City:
+                            <input placeholder="Enter City" type="text" name="ct" required>
+                        </label></td>
+                    <td><label>Country:
+                            <select name="country" required>
+                                <option value="">Select Country</option>
+                                <option value="pk">Pakistan</option>
+                                <option value="saudi">Saudi Arabia</option>
+                                <option value="in">India</option>
+                                <option value="bg">Bangladesh</option>
+                                <option value="af">Afghanistan</option>
+                            </select>
+                        </label></td>
+                </tr>
+            </table>
+
+            <!-- Qualification -->
+            <h3>Qualification</h3>
+            <label><input type="checkbox" name="q1"> High School (10)</label><br>
+            <label><input type="checkbox" name="q2"> Higher School (12)</label><br>
+            <label><input type="checkbox" name="q3"> Graduation</label><br>
+            <label><input type="checkbox" name="q4"> Masters</label><br><br>
+
+            <!-- Gender -->
+            <h3>Gender</h3>
+            <label><input type="radio" name="gender" value="male"> Male</label>
+            <label><input type="radio" name="gender" value="female"> Female</label>
+            <label><input type="radio" name="gender" value="other"> Other</label>
+            <br><br>
+
+            <!-- Upload Picture -->
+            <h3>Upload Documents</h3>
+            <label>Upload Picture:
+                <input type="file" name="pic" required>
+            </label>
+            <br><br>
+
+            <!-- Buttons -->
+            <input type="submit" value="Submit Form">
+            <input type="reset" value="Reset Form">
+
+        </fieldset>
+    </form>
+
+</body>
+
+</html>
